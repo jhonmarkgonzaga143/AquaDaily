@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aqua_primary">#1479F5</color>
+    <color name="aqua_primary_dark">#0B5ED7</color>
+    <color name="aqua_bg_light">#E5F1FD</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

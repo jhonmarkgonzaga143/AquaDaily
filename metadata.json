@@ -1,0 +1,6 @@
+{
+  "name": "AquaDaily",
+  "description": "Offline-first hydration tracker with daily water intake logging, customizable goals, progress streaks, educational health tips, hydration quiz, FAQ, and reminder notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

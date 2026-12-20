@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/aquadaily_launcher_droplet_1796376137283.jpg" alt="AquaDaily App Icon" width="120" height="120" />
+<img src="marketing_teasers/aquadaily_logo_transparent.png" alt="AquaDaily Logo" height="130" />
 
 # AquaDaily
 
